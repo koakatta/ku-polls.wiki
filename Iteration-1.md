@@ -13,15 +13,15 @@ A working web app that displays poll questions, allows a visitor to select a pol
 * home page (index) displays a list of poll questions with links to each question
 * question detail page displays poll questions and a list of choices with a way of selecting a choice
 * results page displays vote totals for a particular question, with navigation links
-4. Implement the view for the home page and start of question detail page (Tutorial part 3)
-5. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
-6. Write Unit Tests (Tutorial part 5)
+3. Implement the view for the home page and start of question detail page (Tutorial part 3)
+4. Implement a web form for question detail page, and back-end to handle the form submission and record a vote (Tutorial part 4)
+5. Write Unit Tests (Tutorial part 5)
 * test that the question is not displayed before starting date (pub_date)
 * test that question is displayed after the pub_date
 * test that the index page displays correctly even if no poll questions available
 * test that "votes" are counted correctly - this is not in the tutorial
-7. Add CSS styling (Tutorial part 6)
-8. Add at least 2 interesting questions to the application
+6. Add CSS styling (Tutorial part 6)
+7. Add at least 2 interesting questions to the application
 # Evaluation Criteria
 1. Application runs and displays a list of current poll questions.
 2. User can select a poll question, see a list of choices, select a choice, and submit his choice. His selection is added to the "vote" count for the selected choice.
