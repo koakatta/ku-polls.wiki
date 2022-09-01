@@ -13,3 +13,5 @@
 13. Customers can view polls result after starting date.
 14. Poll questions are not visible before a poll's starting date.
 15.No responses or changes to responses are allowed after a poll's end date.
+16. Not logged in user can view the polls list.
+17. Not logged in user can view result.
