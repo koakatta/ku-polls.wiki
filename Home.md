@@ -1,4 +1,4 @@
-Project documentation for KU polls web app project.
+Project documentation for KU polls web application project.
 
 * [[Vision Statement]] 
 * [[Development Plan]] 
