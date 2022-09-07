@@ -30,5 +30,9 @@ A working web application that displays poll questions, allows a visitor to sele
 5. All navigation links work correctly.
 6. Application has some CSS styling and the text is easy to read.
 7. Application has at least 2 interesting questions. No dumb questions like "What's up?", "How do you feel?".
-8. All code committed to Github on iteration1 branch and merged into master.
+8. All code committed to GitHub on iteration1 branch and merged into master.
 # Retrospective Summary
+1. I implement all the goals and tested the application so no error and ready to implement new features.
+2. Learned how to make a web application using Django
+3. I don't know how to use html language very well.
+4. I still not know very much about Django so improving application will be hard.
