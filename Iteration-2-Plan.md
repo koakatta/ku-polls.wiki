@@ -34,3 +34,6 @@ Polls web application with new features,better security,better navigation.
 6. User can still view result of poll after end date.
 7. Configuration value is in .env file
 # Retrospective Summary
+1. redirecting from detail to index and displaying error message took a long time to figure out
+2. other requirements is easy to implement
+3. github issue didn't cover all iteration 2 requirements
