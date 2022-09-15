@@ -14,11 +14,13 @@ Polls web application with login feature
 4. implement checking user already voted 
 5. add logout button in polls index
 6. add login page
-7. add register page
+7. add logout page
 8. run test again
 9. implement changing vote after voted
 10. make sure not login user can still view result and poll detail
+11. create new url for log in , log out
 check requirement again
+12. add 2 user remember user and pass
 # Evaluation Criteria
 1. user can log in if not login
 2. not login user cannot vote but can still view result and poll detail
