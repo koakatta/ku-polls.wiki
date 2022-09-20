@@ -28,3 +28,6 @@ check requirement again
 4. one user only have one vote
 5. user can change vote after voted later
 # Retrospective Summary
+1. pre-selecting radio button require new knowledge of template language
+2. login page still not working
+3. not passed test is commented 
